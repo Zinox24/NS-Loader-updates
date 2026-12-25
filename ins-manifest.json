@@ -1,7 +1,7 @@
 {
-  "version": "1.1.2",
+  "version": "1.1.3",
   "url": "https://raw.githubusercontent.com/Zinox24/NS-Loader-updates/main/INS-Loader.exe",
-  "sha256": "8b234e7be0989370e28a72c869e5b7a463f143790c3ea084065f8bbdffea7867",
-  "size": 374784,
-  "notes": "INS Loader v1.1.2 - Post-login update check + 'you are up to date' dialog + stability fixes"
+  "sha256": "4E51E92B0599A4B8BFA6AD4B9378FC6E132EF7A93A3BBD5C9073EC5637733613",
+  "size": 387584,
+  "notes": "INS Loader v1.1.3 - Professional animations + UI sound effects (embers, glow, ripples, fade transitions, synth sounds)"
 }
