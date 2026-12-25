@@ -55,10 +55,6 @@
           "path": "{DATA}\\bluestacks.conf",
           "set": [
             [
-              "bst.feature.discord_url",
-              "https://discord.gg/sZqdTVaVXa"
-            ],
-            [
               "bst.enable_discord_integration",
               "1"
             ],
