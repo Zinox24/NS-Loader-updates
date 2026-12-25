@@ -1,7 +1,88 @@
 {
-  "version": "1.1.3",
+  "version": "1.1.4",
   "url": "https://raw.githubusercontent.com/Zinox24/NS-Loader-updates/main/INS-Loader.exe",
-  "sha256": "4E51E92B0599A4B8BFA6AD4B9378FC6E132EF7A93A3BBD5C9073EC5637733613",
-  "size": 387584,
-  "notes": "INS Loader v1.1.3 - Professional animations + UI sound effects (embers, glow, ripples, fade transitions, synth sounds)"
+  "sha256": "B91D1446B4BC0BD6AC52D03CE5339C910A3856D7F33F699E2ABAFDEA8770DD04",
+  "size": 399872,
+  "notes": "INS Loader v1.1.4 - automatic updates for every emulator install: emulator version INS.7.77.77.47, Discord link and Discord RPC (INS Z!NOX Emu). Update check works on all layouts and delivers small content patches.",
+  "patchRevision": 1,
+  "patches": [
+    {
+      "id": "emulator-7.77.77.47-discord-rpc",
+      "files": [
+        {
+          "path": "{ENGINE}\\Data.vhdx",
+          "replace": [
+            [
+              "NVX.5.77.77.60",
+              "INS.7.77.77.47"
+            ],
+            [
+              "NVX5.77.77.60",
+              "INS5.77.77.47"
+            ],
+            [
+              "INS.5.77.77.60",
+              "INS.7.77.77.47"
+            ],
+            [
+              "INS5.77.77.60",
+              "INS5.77.77.47"
+            ]
+          ]
+        },
+        {
+          "path": "{ENGINE}\\Root.vhd",
+          "replace": [
+            [
+              "NVX.5.77.77.60",
+              "INS.7.77.77.47"
+            ],
+            [
+              "NVX5.77.77.60",
+              "INS5.77.77.47"
+            ],
+            [
+              "INS.5.77.77.60",
+              "INS.7.77.77.47"
+            ],
+            [
+              "INS5.77.77.60",
+              "INS5.77.77.47"
+            ]
+          ]
+        },
+        {
+          "path": "{DATA}\\bluestacks.conf",
+          "set": [
+            [
+              "bst.feature.discord_url",
+              "https://discord.gg/sZqdTVaVXa"
+            ],
+            [
+              "bst.enable_discord_integration",
+              "1"
+            ],
+            [
+              "bst.instance.*.display_name",
+              "INS Z!NOX Emu"
+            ]
+          ]
+        },
+        {
+          "path": "{INSTALL}\\about_config.json",
+          "optional": true,
+          "replace": [
+            [
+              "discord.gg/RnCFMXWXPC",
+              "discord.gg/sZqdTVaVXa"
+            ],
+            [
+              "discord.gg/AFVDXsC6S3",
+              "discord.gg/sZqdTVaVXa"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
 }
