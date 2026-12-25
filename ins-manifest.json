@@ -1,7 +1,7 @@
 {
-  "version": "1.1.1",
-  "url": "https://raw.githubusercontent.com/zinox24/INS-Updates/main/INS-Loader.exe",
+  "version": "1.1.1",   // ← هذا الرقم أهم حاجة، اكبره على 1.1.0
+  "url": "https://raw.githubusercontent.com/Zinox24/NS-Loader-updates/main/INS-Loader.exe",
   "sha256": "f2d7a3bcaf6ebe0f96fe9926966af2a64d74d681be6963ed6310757d6b71c30e9a",
   "size": 369152,
-  "notes": "INS Loader v1.1.1 - Update"
+  "notes": "INS Loader v1.1.1 - Crimson + Discord"
 }
