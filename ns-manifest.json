@@ -3,8 +3,8 @@
   "url": "https://raw.githubusercontent.com/Zinox24/NS-Loader-updates/main/INS-Loader.exe",
   "sha256": "574C2938D5B322FCD5BC2A097CE17F9D5315979577DAA7E86B8BAC2D52F3633F",
   "size": 444416,
-  "notes": "INS Loader v1.1.6 - fixes the emulator UI still showing the old version/Discord: updates the topbar and About page to INS.7.77.77.47 + discord.gg/sZqdTVaVXa, switches the Discord RPC application to INS Z!NOX Emu so Playing/Streaming no longer shows BlueStacks 5 for you or other players, clears the stale QML cache, applies the VHD/Discord RPC patches, and defers patches while the emulator is running.",
-  "patchRevision": 3,
+  "notes": "INS Loader v1.1.6 - Free Fire stability hotfix (content patch, no reinstall): sets OpenGL renderer, 4 CPU cores, 4096 MB RAM, 60 FPS (high FPS off), dedicated GPU and root off so Free Fire no longer closes the emulator on entry; also keeps the INS.7.77.77.47 topbar/About version, discord.gg/sZqdTVaVXa, Discord RPC INS Z!NOX Emu (no more BlueStacks 5), QML cache clear and VHD/Discord patches; defers patches while the emulator is running.",
+  "patchRevision": 4,
   "patches": [
     {
       "id": "emulator-7.77.77.47-ui-discord-rpc",
@@ -61,6 +61,38 @@
             [
               "bst.instance.*.display_name",
               "INS Z!NOX Emu"
+            ],
+            [
+              "bst.prefer_dedicated_gpu",
+              "1"
+            ],
+            [
+              "bst.instance.*.graphics_engine",
+              "aga"
+            ],
+            [
+              "bst.instance.*.graphics_renderer",
+              "gl"
+            ],
+            [
+              "bst.instance.*.cpus",
+              "4"
+            ],
+            [
+              "bst.instance.*.ram",
+              "4096"
+            ],
+            [
+              "bst.instance.*.enable_high_fps",
+              "0"
+            ],
+            [
+              "bst.instance.*.max_fps",
+              "60"
+            ],
+            [
+              "bst.instance.*.enable_root_access",
+              "0"
             ]
           ]
         },
