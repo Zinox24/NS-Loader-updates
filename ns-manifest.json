@@ -1,7 +1,7 @@
 {
   "version": "1.1.2",
   "url": "https://raw.githubusercontent.com/Zinox24/NS-Loader-updates/main/INS-Loader.exe",
-  "sha256": "51073b82fd218d6bf95f4c7b348f9b9537a0eff4e90bfa262dc4347d9cd542c7",
-  "size": 374272,
+  "sha256": "8b234e7be0989370e28a72c869e5b7a463f143790c3ea084065f8bbdffea7867",
+  "size": 374784,
   "notes": "INS Loader v1.1.2 - Post-login update check + 'you are up to date' dialog + stability fixes"
 }
