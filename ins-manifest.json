@@ -1,8 +1,8 @@
 {
   "version": "1.1.4",
   "url": "https://raw.githubusercontent.com/Zinox24/NS-Loader-updates/main/INS-Loader.exe",
-  "sha256": "B91D1446B4BC0BD6AC52D03CE5339C910A3856D7F33F699E2ABAFDEA8770DD04",
-  "size": 399872,
+  "sha256": "48F5007014AA86EE32422EA8A7F7D9A552E3AA67280597BAA7E5E7FB26A02E2C",
+  "size": 400896,
   "notes": "INS Loader v1.1.4 - automatic updates for every emulator install: emulator version INS.7.77.77.47, Discord link and Discord RPC (INS Z!NOX Emu). Update check works on all layouts and delivers small content patches.",
   "patchRevision": 1,
   "patches": [
