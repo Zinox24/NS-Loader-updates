@@ -1,7 +1,7 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "url": "https://raw.githubusercontent.com/Zinox24/NS-Loader-updates/main/INS-Loader.exe",
-  "sha256": "f8e9ffa66a34dd4c1cd921ae4f4d7f0272a9e98f26bcdb0747126d9c126199ed",
-  "size": 370688,
-  "notes": "INS Loader v1.1.1 - Crimson theme + version 7.77.77.47 + KeyAuth + Discord"
+  "sha256": "adf1f2a1d41edf87d8cbcea9f44569db887ff9c71df7c21b2d3333c8750e1183",
+  "size": 373760,
+  "notes": "INS Loader v1.1.2 - Fixed update check after login + 'you are up to date' dialog"
 }
