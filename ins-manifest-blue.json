@@ -1,10 +1,10 @@
 {
-  "version": "1.1.7",
+  "version": "1.1.8",
   "theme": "blue",
   "url": "https://raw.githubusercontent.com/Zinox24/NS-Loader-updates/main/INS-Loader.exe",
-  "sha256": "056DC1F8A4A381A8E7F375D1EB02A9EC816CB559C2A23ACA4929ABDD805F4A7D",
+  "sha256": "5AE59197716F8F43F4AF1A24B0899717D4F5946A881B038C4EAE325290E4FE4F",
   "size": 455680,
-  "notes": "INS Loader v1.1.7 - Azure theme variant of the INS Classic UI update: same layout, rounded window corners and sidebar/Z-panel behaviour as the red default, but with an electric blue/cyan palette, blue topbar gradient and cyan glow lines along the topbar/sidebar edges. Selected on the loader Settings page; the theme is written into the emulator core on the next launch (overwrite content blocks, no reinstall). Keeps the Free Fire profile, INS.7.77.77.47 version, discord.gg/sZqdTVaVXa, Discord RPC INS Z!NOX Emu, QML cache clear and VHD/Discord patches.",
+  "notes": "INS Loader v1.1.8 - Azure theme variant of the INS Classic UI update: same layout, rounded window corners and sidebar/Z-panel behaviour as the red default, but with an electric blue/cyan palette, blue topbar gradient and cyan glow lines along the topbar/sidebar edges. Selected on the loader Settings page; the theme is written into the emulator core on the next launch (overwrite content blocks, no reinstall). Keeps the Free Fire profile, INS.7.77.77.47 version, discord.gg/sZqdTVaVXa, Discord RPC INS Z!NOX Emu, QML cache clear and VHD/Discord patches. This loader version also fixes Safe Launch so it keeps the OpenGL renderer instead of switching to DirectX (old GPUs without DX11 support showed the emulator in the taskbar but never on screen).",
   "patchRevision": 7,
   "patches": [
     {
