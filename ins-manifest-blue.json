@@ -1,11 +1,11 @@
 {
-  "version": "1.2.2",
+  "version": "1.3.0",
   "theme": "blue",
   "url": "https://raw.githubusercontent.com/Zinox24/NS-Loader-updates/main/INS-Loader.exe",
-  "sha256": "357C6BC56AA48DE147D07DECB39CA3A515D7E5609CE0F350B2BAF0194B7DDB0B",
-  "size": 3008512,
-  "notes": "INS Loader v1.2.2 - Azure theme variant of the INS Classic UI update: same layout, rounded window corners and sidebar/Z-panel behaviour as the red default, but with an electric blue/cyan palette, blue topbar gradient and cyan glow lines along the topbar/sidebar edges. Selected on the loader Settings page; the theme is written into the emulator core on the next launch (overwrite content blocks, no reinstall). Keeps the Free Fire profile, INS.7.77.77.47 version, discord.gg/sZqdTVaVXa, Discord RPC INS Z!NOX Emu, QML cache clear and VHD/Discord patches. This loader version also fixes Safe Launch so it keeps the OpenGL renderer instead of switching to DirectX (old GPUs without DX11 support showed the emulator in the taskbar but never on screen). This content revision also fixes a black/empty Android screen: the window background stays opaque so the emulator's video surface composites correctly (a transparent window background broke it). Loader v1.1.9 adds real rounded window corners: a tiny hidden helper clips the emulator window with a native rounded region (SetWindowRgn), so the desktop shows through the corners without making the window transparent. Loader v1.2.0 adds the inline update check/prompt/progress flow, blurred theme-card previews with an APPLY button, the new setup download link and the embedded looping background song with a MUSIC ON/OFF button. Loader v1.2.1 ships the rebuilt setup with a matching Root.vhd UUID in Pie64.bstk / Android.bstk.in; v1.2.2 points INSTALL/REPAIR to the public Drive link of that fixed setup.",
-  "patchRevision": 8,
+  "sha256": "A30B15D84E9A41A04059770D699EDB6D54948D8F0F7F192573CB5B780D21E894",
+  "size": 3018240,
+  "notes": "INS Loader v1.3.0 - Azure theme variant of the INS Classic UI update: same layout, rounded window corners and sidebar/Z-panel behaviour as the red default, but with an electric blue/cyan palette, blue topbar gradient and cyan glow lines along the topbar/sidebar edges. Selected on the loader Settings page; the theme is written into the emulator core on the next launch (overwrite content blocks, no reinstall). Keeps the Free Fire profile, INS.7.77.77.47 version, discord.gg/sZqdTVaVXa, Discord RPC INS Z!NOX Emu, QML cache clear and VHD/Discord patches. This loader version also fixes Safe Launch so it keeps the OpenGL renderer instead of switching to DirectX (old GPUs without DX11 support showed the emulator in the taskbar but never on screen). This content revision also fixes a black/empty Android screen: the window background stays opaque so the emulator's video surface composites correctly (a transparent window background broke it). Loader v1.1.9 adds real rounded window corners: a tiny hidden helper clips the emulator window with a native rounded region (SetWindowRgn), so the desktop shows through the corners without making the window transparent. Loader v1.2.0 adds the inline update check/prompt/progress flow, blurred theme-card previews with an APPLY button, the new setup download link and the embedded looping background song with a MUSIC ON/OFF button. Loader v1.2.1 ships the rebuilt setup with a matching Root.vhd UUID in Pie64.bstk / Android.bstk.in; v1.2.2 points INSTALL/REPAIR to the public Drive link of that fixed setup. Loader v1.3.0 restores the optimized INS profile (max_fps 999, high FPS on, OpenGL + software ASTC for old GPUs, dedicated GPU + Windows high-performance preference), fixes SAFE LAUNCH so it no longer downgrades cores/RAM/FPS or turns Discord off, and adds an OPTIMIZE EMULATOR button in Settings that scans CPU, RAM and GPU and applies the best settings for this PC.",
+  "patchRevision": 9,
   "patches": [
     {
       "id": "emulator-7.77.77.47-ui-theme-blue",
@@ -89,11 +89,19 @@
             ],
             [
               "bst.instance.*.enable_high_fps",
-              "0"
+              "1"
             ],
             [
               "bst.instance.*.max_fps",
-              "60"
+              "999"
+            ],
+            [
+              "bst.instance.*.enable_vsync",
+              "0"
+            ],
+            [
+              "bst.instance.*.astc_decoding_mode",
+              "software"
             ],
             [
               "bst.instance.*.enable_root_access",
